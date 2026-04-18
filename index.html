@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <!-- ==== Bootstarp CSS File v5.3 ==== -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- ==== Main CSS File ==== -->
+    <link rel="stylesheet" href="css/style.css">
+     
+</head>
+<body>
+    
+    <main class="container mt-5 pt-5">
+        <div class="row col-md-10 m-auto">
+            <h2 class="text-center mb-5">Convert Dollar To L.E</h2>
+            <form onsubmit="return convertData()" >
+                <input id="dollar" class="form-control my-3" type="text" name="dollar" placeholder="Enter Amount of Dollar">
+                <input class="btn btn-success w-100" type="submit" value="Convert">
+            </form>
+            <h5 id="result"></h5>
+        </div>
+    </main>
+
+    <!-- ==== Bootstrap JS File ==== -->
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- ==== Main JS File ==== -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
